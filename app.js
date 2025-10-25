@@ -6,7 +6,7 @@ let tries = 1;
 function showTextOnScreen(tag , text) {
     let blank = document.querySelector(tag);
     blank.innerHTML = text;
-    responsiveVoice.speak(text, 'UK English Female', {rate: 1.3});
+    responsiveVoice.speak(text, 'UK English Female', {rate: 1.2});
     
     // alternative for speech
     // if ('speechSynthesis' in window) {
